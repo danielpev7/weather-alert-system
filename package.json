@@ -1,0 +1,31 @@
+{
+  "name": "weather-alert-system",
+  "version": "1.0.0",
+  "description": "Distributed weather alert system using Tomorrow.io API",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend",
+    "worker"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:worker": "npm run dev --workspace=worker",
+    "build:backend": "npm run build --workspace=backend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "build:worker": "npm run build --workspace=worker",
+    "build:all": "npm run build:backend && npm run build:frontend && npm run build:worker",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "prisma:generate": "npm run prisma:generate --workspace=backend",
+    "prisma:migrate": "npm run prisma:migrate --workspace=backend",
+    "prisma:studio": "npm run prisma:studio --workspace=backend"
+  },
+  "keywords": ["weather", "alerts", "tomorrow.io", "distributed-system"],
+  "author": "",
+  "license": "MIT"
+}
+
