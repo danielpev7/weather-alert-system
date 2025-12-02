@@ -1,6 +1,6 @@
 # Weather Alert System 🌤️
 
-A distributed full-stack weather alert system built for the Tomorrow.io Engineering Challenge. This application allows users to view real-time weather data, create personalized weather alerts, and monitor alert statuses with 3-day forecast analysis.
+A distributed full-stack weather alert system. This application allows users to view real-time weather data, create personalized weather alerts, and monitor alert statuses with 3-day forecast analysis.
 
 ## 🎯 Features
 
@@ -527,10 +527,6 @@ For production deployment, consider:
 - Weather data is cached for 5 minutes to reduce API calls
 - Alert evaluation runs every 5 minutes (configurable)
 - Forecast analysis shows the next 72 hours of data
-
-## 👤 Author
-
-This project was created as a take-home assignment for Tomorrow.io's Full-Stack Engineer position.
 
 ## 📄 License
 
